@@ -1,4 +1,7 @@
-console.log("hsit")
+console.log("Hello");
+
 setTimeout(() => {
-    console.log("this message is displayed after 2 second");
-}, 2000);
+    console.log("Welcome to JavaScript");
+}, 3000);
+
+console.log("Good Morning");
